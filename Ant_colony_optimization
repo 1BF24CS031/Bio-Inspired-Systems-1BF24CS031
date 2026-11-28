@@ -80,3 +80,6 @@ for phase_id, dur_idx in enumerate(best_schedule_idx):
     allocated_time = possible_durations[dur_idx]
     print(f"{phase_name} (Queue: {queue_size} vehicles) -> Allocated Green: {allocated_time}s")
 print(f"Estimated Total System Delay Score: {colony_delays[best_ant_idx]:.2f}")
+
+print("Name: Advit Shanbhag")
+print("USN: 1BF24CS031")
